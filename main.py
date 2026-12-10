@@ -6,7 +6,7 @@ cut off mid-word so the death happens inside the joke.
 import os
 from pathlib import Path
 
-ENTRY = "At 1% my phone turns Victorian widow: screen dimming, whispering 'tell the charger I loved him,' then dying mid-text at 'I lo-'."
+ENTRY = "At 1% my phone turns Victorian widow: screen dimming, whispering 'tell the charger I loved him,' then dying mid-text at 'I lo-'"
 assert len(ENTRY) <= 140
 
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
